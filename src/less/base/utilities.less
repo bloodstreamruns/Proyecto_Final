@@ -1,0 +1,71 @@
+.flex {
+    display: flex;
+}
+
+.flex-row {
+    .flexbox(row);
+}
+
+.flex-col {
+    .flexbox(column);
+}
+
+.flex-fullcenter {
+    .flex-center();
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.full-center {
+    .flex-center();
+    min-height: 0;
+    flex: 1 0;
+}
+
+.flex-gallery {
+    .flexbox(row; flex-start; stretch; wrap);
+    gap: @space[3];
+}
+
+.generarGaps(@iteracion: 0) when (@iteracion =< 8) {
+    .gap-@{iteracion} {
+        gap: @space[$@iteracion];
+    }
+    .generarGaps((@iteracion + 1));
+}
+
+.generarGaps();
+
+.text-left {
+    text-align: left;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.visually-hidden {
+    .sr-only();
+}
+
+.hide-until-tablet {
+    .mq-below(tablet, { display: none !important; });
+}
+
+.hide-from-tablet {
+    .mq(tablet, { display: none !important; });
+}
+
+.hide-until-desktop {
+    .mq-below(desktop, { display: none !important; });
+}
+
+.hide-from-desktop {
+    .mq(desktop, { display: none !important; });
+}
