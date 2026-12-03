@@ -1,36 +1,60 @@
 .site-footer {
-    padding: @space-6 0 @space-4;
-    background-color: @color-primary;
-    color: @color-primary-contrast;
+    background-color: @alternate-bg-color;
+    .on-dark();
 
-    a {
-        color: inherit;
-        &:hover {
-            text-decoration: underline;
+    .site-footer-grid {
+        display: grid;
+        gap: @space[6];
+        padding-top: @space[7];
+        padding-bottom: @space[7];
+        .mq(tablet, {
+            grid-template-columns: 1.4fr 1fr;
+        });
+    }
+
+    .site-footer-marca {
+        .brand-nombre {
+            margin-bottom: @space[3];
+            font-family: @font-family[display];
+            font-size: 1.75rem;
+            font-weight: @font-weight[black];
+            letter-spacing: @letter-spacing[wide];
+            text-transform: uppercase;
+            color: @accent-color;
+        }
+        .brand-sub {
+            font-size: 0.8rem;
+            font-weight: @font-weight[medium];
+            letter-spacing: @letter-spacing[wider];
+            color: @primary-text-color;
         }
     }
 
-    h2,
-    h3,
-    h4 {
-        margin-bottom: @space-3;
-        font-size: @font-size-lg;
+    .site-footer-titulo {
+        margin-bottom: @space[3];
+        font-size: @font-size[h5];
+        color: @accent-color;
     }
 
-    ul {
+    nav ul {
         margin: 0;
         padding: 0;
         list-style: none;
+        columns: 2;
         li {
-            margin-bottom: @space-2;
+            margin-bottom: @space[2];
+        }
+        a {
+            text-decoration: none;
+            &:hover {
+                text-decoration: underline;
+            }
         }
     }
 
-    .footer-bottom {
-        margin-top: @space-5;
-        padding-top: @space-4;
-        border-top: 1px solid fade(@color-primary-contrast, 25%);
-        font-size: @font-size-sm;
-        text-align: center;
+    .site-footer-legal {
+        padding: @space[4] 0;
+        border-top: 1px solid fade(@primary-text-color, 15%);
+        color: fade(@primary-text-color, 75%);
     }
 }

@@ -78,6 +78,19 @@
     overflow: hidden;
 }
 
+.on-dark() {
+    color: @primary-text-color;
+    a {
+        color: @accent-color;
+        &:hover {
+            color: lighten(@accent-color, 15%);
+        }
+    }
+    :focus-visible {
+        .focus-ring(@accent-color);
+    }
+}
+
 .text-color-on(@bg) when (luma(@bg) >= 18%) {
     color: @secondary-text-color;
 }

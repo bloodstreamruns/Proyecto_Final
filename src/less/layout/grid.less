@@ -1,0 +1,39 @@
+.grid {
+    .row {
+        .flexbox(row; flex-start; stretch; wrap);
+        margin-left: -@space[2];
+        margin-right: -@space[2];
+
+        [class*="col-"] {
+            flex: 0 0 100%;
+            max-width: 100%;
+            padding: @space[2];
+        }
+
+        .generarColumnas(""; 12);
+
+        .offset-clear {
+            margin-left: 0;
+        }
+
+        .mq(tablet, {
+            .generarColumnas("m-"; 12);
+            .offset-m-clear {
+                margin-left: 0;
+            }
+        });
+
+        .mq(desktop, {
+            .generarColumnas("l-"; 12);
+            .offset-l-clear {
+                margin-left: 0;
+            }
+        });
+    }
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: ~"repeat(auto-fill, minmax(min(100%, 16rem), 1fr))";
+    gap: @space[5];
+}
