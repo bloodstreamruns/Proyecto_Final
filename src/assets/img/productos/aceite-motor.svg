@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="#e3e9ed"/><path d="M130 100c0-14 10-24 24-24h92c14 0 24 10 24 24v132c0 10-8 18-18 18H148c-10 0-18-8-18-18z" fill="#f2f5f7" stroke="#0d1b24" stroke-width="4"/>
+<rect x="178" y="52" width="44" height="28" rx="4" fill="#fbbf00" stroke="#0d1b24" stroke-width="4"/>
+<path d="M270 110h20c12 0 20 8 20 20v50c0 12-8 20-20 20h-20" fill="none" stroke="#0d1b24" stroke-width="4"/>
+<rect x="130" y="130" width="140" height="90" fill="#053f52"/>
+<text x="200" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#fbbf00">5W-30</text>
+<text x="200" y="200" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="16" fill="#e3e9ed">MOTOR OIL</text>
+<rect x="130" y="76" width="140" height="174" rx="18" fill="none" stroke="#0d1b24" stroke-width="4"/></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="#e3e9ed"/><rect x="90" y="96" width="220" height="140" rx="8" fill="#18698c" stroke="#0d1b24" stroke-width="4"/>
+<rect x="90" y="96" width="220" height="26" fill="#0d1b24"/>
+<rect x="116" y="70" width="34" height="26" rx="3" fill="#aab6bd" stroke="#0d1b24" stroke-width="4"/>
+<rect x="250" y="70" width="34" height="26" rx="3" fill="#aab6bd" stroke="#0d1b24" stroke-width="4"/>
+<text x="133" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#e3e9ed">+</text>
+<text x="267" y="118" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="26" fill="#e3e9ed">-</text>
+<rect x="120" y="148" width="160" height="62" rx="4" fill="#fbbf00"/>
+<text x="200" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#0d1b24">12V</text></svg>

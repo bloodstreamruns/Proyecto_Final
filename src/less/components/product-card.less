@@ -1,0 +1,21 @@
+.product-card {
+    .product-card-nombre {
+        margin-bottom: @space[2];
+        font-size: @font-size[h5];
+    }
+
+    .product-card-marca {
+        margin-bottom: @space[1];
+        font-weight: @font-weight[medium];
+    }
+
+    .product-card-compat {
+        margin-bottom: 0;
+        font-size: @font-size[small];
+        color: @neutral[muted];
+    }
+
+    &[hidden] {
+        display: none;
+    }
+}

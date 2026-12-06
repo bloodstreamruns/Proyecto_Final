@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="#e3e9ed"/><rect x="100" y="104" width="200" height="92" rx="14" fill="#7d8b93" stroke="#0d1b24" stroke-width="4"/>
+<rect x="100" y="134" width="200" height="32" fill="#fbbf00"/>
+<text x="200" y="158" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="18" fill="#0d1b24">FUEL</text>
+<rect x="100" y="104" width="200" height="92" rx="14" fill="none" stroke="#0d1b24" stroke-width="4"/>
+<rect x="60" y="136" width="40" height="28" rx="4" fill="#aab6bd" stroke="#0d1b24" stroke-width="4"/>
+<rect x="300" y="136" width="40" height="28" rx="4" fill="#aab6bd" stroke="#0d1b24" stroke-width="4"/>
+<path d="M120 116v20M280 116v20" stroke="#fff" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
+<path d="M140 104V84h20M260 196v20h-20" fill="none" stroke="#0d1b24" stroke-width="4" stroke-linecap="round"/></svg>
