@@ -1,0 +1,21 @@
+<footer class="site-footer">
+    <div class="container site-footer-grid">
+        <div class="site-footer-marca">
+            <p class="brand-nombre">Atlas <span class="brand-sub">Repuestos</span></p>
+            <p>{{sitio.descripcion}}</p>
+        </div>
+        <nav aria-label="Mapa del sitio">
+            <h2 class="site-footer-titulo">Navegación</h2>
+            <ul>
+                {{#each menu}}
+                <li><a href="{{href}}">{{texto}}</a></li>
+                {{/each}}
+            </ul>
+        </nav>
+    </div>
+    <div class="site-footer-legal">
+        <div class="container">
+            <small>&copy; {{sitio.anio}} {{sitio.nombre}}. Todos los derechos reservados.</small>
+        </div>
+    </div>
+</footer>

@@ -1,0 +1,60 @@
+.site-footer {
+    background-color: @alternate-bg-color;
+    .on-dark();
+
+    .site-footer-grid {
+        display: grid;
+        gap: @space[6];
+        padding-top: @space[7];
+        padding-bottom: @space[7];
+        .mq(tablet, {
+            grid-template-columns: 1.4fr 1fr;
+        });
+    }
+
+    .site-footer-marca {
+        .brand-nombre {
+            margin-bottom: @space[3];
+            font-family: @font-family[display];
+            font-size: 1.75rem;
+            font-weight: @font-weight[black];
+            letter-spacing: @letter-spacing[wide];
+            text-transform: uppercase;
+            color: @accent-color;
+        }
+        .brand-sub {
+            font-size: 0.8rem;
+            font-weight: @font-weight[medium];
+            letter-spacing: @letter-spacing[wider];
+            color: @primary-text-color;
+        }
+    }
+
+    .site-footer-titulo {
+        margin-bottom: @space[3];
+        font-size: @font-size[h5];
+        color: @accent-color;
+    }
+
+    nav ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        columns: 2;
+        li {
+            margin-bottom: @space[2];
+        }
+        a {
+            text-decoration: none;
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .site-footer-legal {
+        padding: @space[4] 0;
+        border-top: 1px solid fade(@primary-text-color, 15%);
+        color: fade(@primary-text-color, 75%);
+    }
+}
