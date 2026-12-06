@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="#e3e9ed"/><rect x="110" y="236" width="180" height="14" rx="4" fill="#2b3a44" stroke="#0d1b24" stroke-width="3"/>
-<path d="M118 236V104c0-14 10-24 24-24h116c14 0 24 10 24 24v132z" fill="#18698c" stroke="#0d1b24" stroke-width="4" stroke-linejoin="round"/>
-<path d="M128 80h144l-8 -16H136z" fill="#56636b" stroke="#0d1b24" stroke-width="4" stroke-linejoin="round"/>
-<rect x="118" y="132" width="164" height="60" fill="#fbbf00"/>
-<text x="200" y="172" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="24" fill="#0d1b24">ACEITE</text>
-<path d="M134 96v132" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round"/></svg>

@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300"><rect width="400" height="300" fill="#e3e9ed"/><rect x="120" y="70" width="160" height="150" rx="10" fill="#2b3a44" stroke="#0d1b24" stroke-width="4"/>
-<rect x="136" y="86" width="128" height="60" rx="4" fill="#e3e9ed"/>
-<text x="200" y="124" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="30" fill="#0d1b24">12V 30A</text>
-<path d="M150 168h30M220 168h30M150 190h100" stroke="#56636b" stroke-width="4" stroke-linecap="round"/>
-<g fill="#fbbf00" stroke="#0d1b24" stroke-width="3"><rect x="140" y="220" width="12" height="40"/><rect x="174" y="220" width="12" height="40"/><rect x="214" y="220" width="12" height="40"/><rect x="248" y="220" width="12" height="40"/></g></svg>

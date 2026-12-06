@@ -1,183 +1,195 @@
+// Productos del catálogo de Atlas Repuestos.
+// Campos: id, nombre, marca, compatibilidad, categoria (id de categorias.js), imagen, alt.
+// Para agregar un repuesto: guardar la foto en src/assets/img/productos/ y copiar un bloque de esta lista.
 const productos = [
     {
-        id: "pastillas-freno",
-        nombre: "Pastillas de freno delanteras",
-        marca: "Marca por definir",
-        compatibilidad: "Toyota Corolla 2008-2014",
-        categoria: "frenos",
-        imagen: "/src/assets/img/productos/pastillas-freno.svg",
-        alt: "Pastillas de freno delanteras"
-    },
-    {
         id: "disco-freno",
-        nombre: "Disco de freno ventilado",
+        nombre: "Disco de freno con caliper",
         marca: "Marca por definir",
-        compatibilidad: "Honda Civic 2006-2011",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "frenos",
-        imagen: "/src/assets/img/productos/disco-freno.svg",
-        alt: "Disco de freno ventilado"
+        imagen: "/src/assets/img/productos/disco-freno.jpg",
+        alt: "Disco de freno perforado con caliper rojo"
     },
     {
-        id: "liquido-frenos",
-        nombre: "Líquido de frenos DOT 4",
+        id: "pastillas-freno",
+        nombre: "Pastillas de freno",
         marca: "Marca por definir",
-        compatibilidad: "Universal",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "frenos",
-        imagen: "/src/assets/img/productos/liquido-frenos.svg",
-        alt: "Botella de líquido de frenos DOT 4"
-    },
-    {
-        id: "filtro-aceite",
-        nombre: "Filtro de aceite",
-        marca: "Marca por definir",
-        compatibilidad: "Nissan Sentra 2010-2016",
-        categoria: "motor",
-        imagen: "/src/assets/img/productos/filtro-aceite.svg",
-        alt: "Filtro de aceite"
+        imagen: "/src/assets/img/productos/pastillas-freno.jpg",
+        alt: "Pastillas de freno"
     },
     {
         id: "bujia",
         nombre: "Bujía",
         marca: "Marca por definir",
-        compatibilidad: "Toyota Corolla 2008-2014",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/bujia.svg",
+        imagen: "/src/assets/img/productos/bujia.jpg",
         alt: "Bujía"
     },
     {
-        id: "correa-distribucion",
-        nombre: "Correa de distribución",
-        marca: "Marca por definir",
-        compatibilidad: "Hyundai Accent 2012-2018",
+        id: "aceite-diesel",
+        nombre: "Aceite de motor diésel SAE 15W-40",
+        marca: "Motorcraft (Ford)",
+        compatibilidad: "Motores diésel Ford Super Duty",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/correa-distribucion.svg",
-        alt: "Correa de distribución"
+        imagen: "/src/assets/img/productos/aceite-diesel.jpg",
+        alt: "Envase de aceite de motor Motorcraft diésel 15W-40"
+    },
+    {
+        id: "filtros",
+        nombre: "Filtros de aire",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/filtros.jpg",
+        alt: "Filtros de aire para motor"
+    },
+    {
+        id: "filtro-aceite",
+        nombre: "Filtro de aceite",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/filtro-aceite.jpg",
+        alt: "Filtro de aceite cilíndrico amarillo"
+    },
+    {
+        id: "bomba-agua",
+        nombre: "Bomba de agua",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/bomba-agua.jpg",
+        alt: "Bomba de agua del motor"
+    },
+    {
+        id: "soporte-motor",
+        nombre: "Soporte de motor",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/soporte-motor.jpg",
+        alt: "Soporte de motor de goma y metal"
+    },
+    {
+        id: "tensor-correa",
+        nombre: "Tensor de correa",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/tensor-correa.jpg",
+        alt: "Tensor de correa con resorte y polea"
+    },
+    {
+        id: "polea",
+        nombre: "Polea tensora",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/polea.jpg",
+        alt: "Polea tensora"
+    },
+    {
+        id: "cuerpo-aceleracion",
+        nombre: "Cuerpo de aceleración",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/cuerpo-aceleracion.jpg",
+        alt: "Cuerpo de aceleración con su empaque"
+    },
+    {
+        id: "metales-bancada",
+        nombre: "Metales de bancada (juego)",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar medida y modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/metales-bancada.jpg",
+        alt: "Juego de metales de bancada"
+    },
+    {
+        id: "balinera",
+        nombre: "Balinera (rodamiento)",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar medida y modelo",
+        categoria: "suspension",
+        imagen: "/src/assets/img/productos/balinera.jpg",
+        alt: "Balineras o rodamientos"
     },
     {
         id: "amortiguador",
-        nombre: "Amortiguador trasero",
+        nombre: "Amortiguador delantero",
         marca: "Marca por definir",
-        compatibilidad: "Honda Civic 2006-2011",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "suspension",
-        imagen: "/src/assets/img/productos/amortiguador.svg",
-        alt: "Amortiguador trasero"
+        imagen: "/src/assets/img/productos/amortiguador.jpg",
+        alt: "Amortiguador delantero"
     },
     {
-        id: "rotula",
-        nombre: "Rótula de suspensión",
+        id: "bobina-encendido",
+        nombre: "Bobina de encendido",
         marca: "Marca por definir",
-        compatibilidad: "Nissan Sentra 2010-2016",
-        categoria: "suspension",
-        imagen: "/src/assets/img/productos/rotula.svg",
-        alt: "Rótula de suspensión"
-    },
-    {
-        id: "terminal-direccion",
-        nombre: "Terminal de dirección",
-        marca: "Marca por definir",
-        compatibilidad: "Toyota Hilux 2005-2015",
-        categoria: "suspension",
-        imagen: "/src/assets/img/productos/terminal-direccion.svg",
-        alt: "Terminal de dirección"
-    },
-    {
-        id: "bateria",
-        nombre: "Batería 12V",
-        marca: "Marca por definir",
-        compatibilidad: "Universal para autos de pasajeros",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/bateria.svg",
-        alt: "Batería de 12 voltios"
+        imagen: "/src/assets/img/productos/bobina-encendido.jpg",
+        alt: "Bobina de encendido"
     },
     {
-        id: "foco",
-        nombre: "Foco para faro delantero",
+        id: "sensor-detonacion",
+        nombre: "Sensor de detonación",
         marca: "Marca por definir",
-        compatibilidad: "Universal",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/foco.svg",
-        alt: "Foco para faro delantero"
+        imagen: "/src/assets/img/productos/sensor-detonacion.jpg",
+        alt: "Sensor de detonación"
     },
     {
-        id: "fusibles",
-        nombre: "Juego de fusibles",
+        id: "sensor-flujo-aire",
+        nombre: "Sensor de flujo de aire",
         marca: "Marca por definir",
-        compatibilidad: "Universal",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/fusibles.svg",
-        alt: "Juego de fusibles de cuchilla"
+        imagen: "/src/assets/img/productos/sensor-flujo-aire.jpg",
+        alt: "Sensor de flujo de aire"
     },
     {
-        id: "zapatas-freno",
-        nombre: "Zapatas de freno traseras",
+        id: "sensor-aceleracion",
+        nombre: "Sensor de aceleración",
         marca: "Marca por definir",
-        compatibilidad: "Toyota Hilux 2005-2015",
-        categoria: "frenos",
-        imagen: "/src/assets/img/productos/zapatas-freno.svg",
-        alt: "Zapatas de freno traseras"
-    },
-    {
-        id: "filtro-aire",
-        nombre: "Filtro de aire",
-        marca: "Marca por definir",
-        compatibilidad: "Hyundai Accent 2012-2018",
-        categoria: "motor",
-        imagen: "/src/assets/img/productos/filtro-aire.svg",
-        alt: "Filtro de aire de motor"
-    },
-    {
-        id: "aceite-motor",
-        nombre: "Aceite de motor 5W-30",
-        marca: "Marca por definir",
-        compatibilidad: "Universal",
-        categoria: "motor",
-        imagen: "/src/assets/img/productos/aceite-motor.svg",
-        alt: "Envase de aceite de motor 5W-30"
-    },
-    {
-        id: "filtro-combustible",
-        nombre: "Filtro de combustible",
-        marca: "Marca por definir",
-        compatibilidad: "Nissan Sentra 2010-2016",
-        categoria: "motor",
-        imagen: "/src/assets/img/productos/filtro-combustible.svg",
-        alt: "Filtro de combustible"
-    },
-    {
-        id: "resorte-suspension",
-        nombre: "Resorte de suspensión",
-        marca: "Marca por definir",
-        compatibilidad: "Honda Civic 2006-2011",
-        categoria: "suspension",
-        imagen: "/src/assets/img/productos/resorte-suspension.svg",
-        alt: "Resorte de suspensión"
-    },
-    {
-        id: "buje-suspension",
-        nombre: "Buje de suspensión",
-        marca: "Marca por definir",
-        compatibilidad: "Toyota Corolla 2008-2014",
-        categoria: "suspension",
-        imagen: "/src/assets/img/productos/buje-suspension.svg",
-        alt: "Buje de suspensión"
-    },
-    {
-        id: "rele",
-        nombre: "Relé 12V",
-        marca: "Marca por definir",
-        compatibilidad: "Universal",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/rele.svg",
-        alt: "Relé de 12 voltios"
+        imagen: "/src/assets/img/productos/sensor-aceleracion.jpg",
+        alt: "Sensor de posición de aceleración"
     },
     {
-        id: "alternador",
-        nombre: "Alternador",
+        id: "sensor-oxigeno",
+        nombre: "Sensor de oxígeno",
         marca: "Marca por definir",
-        compatibilidad: "Toyota Corolla 2008-2014",
+        compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/alternador.svg",
-        alt: "Alternador"
+        imagen: "/src/assets/img/productos/sensor-oxigeno.jpg",
+        alt: "Sensor de oxígeno con cable"
+    },
+    {
+        id: "sensor-velocidad",
+        nombre: "Sensor de velocidad",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "electrico",
+        imagen: "/src/assets/img/productos/sensor-velocidad.jpg",
+        alt: "Sensor de velocidad"
+    },
+    {
+        id: "sensor-leva",
+        nombre: "Sensor de leva",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "electrico",
+        imagen: "/src/assets/img/productos/sensor-leva.jpg",
+        alt: "Sensor de posición del árbol de levas"
     }
 ];
 

@@ -3,28 +3,28 @@ const categorias = [
     {
         id: "frenos",
         nombre: "Frenos",
-        descripcion: "Pastillas, discos y líquido de frenos.",
+        descripcion: "Discos y pastillas de freno.",
         imagen: "/src/assets/img/productos/categoria-frenos.svg",
         alt: "Icono de disco de freno"
     },
     {
         id: "motor",
         nombre: "Motor",
-        descripcion: "Filtros, bujías y correas.",
+        descripcion: "Bujías, filtros, aceite, bomba de agua, tensores y más.",
         imagen: "/src/assets/img/productos/categoria-motor.svg",
         alt: "Icono de motor"
     },
     {
         id: "suspension",
         nombre: "Suspensión",
-        descripcion: "Amortiguadores, rótulas y terminales.",
+        descripcion: "Balineras y amortiguadores.",
         imagen: "/src/assets/img/productos/categoria-suspension.svg",
         alt: "Icono de resorte de suspensión"
     },
     {
         id: "electrico",
-        nombre: "Eléctrico",
-        descripcion: "Baterías, focos y fusibles.",
+        nombre: "Eléctrico y sensores",
+        descripcion: "Sensores y bobinas de encendido.",
         imagen: "/src/assets/img/productos/categoria-electrico.svg",
         alt: "Icono de batería"
     }
