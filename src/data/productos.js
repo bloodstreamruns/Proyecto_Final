@@ -1,6 +1,3 @@
-// Productos del catálogo (ejemplos iniciales, reemplazar con el inventario real).
-// Campos: id, nombre, marca, compatibilidad, categoria (id de categorias.js), imagen, alt.
-// Para usar una foto real: guardarla en src/assets/img/productos/ y cambiar el campo "imagen".
 const productos = [
     {
         id: "pastillas-freno",
