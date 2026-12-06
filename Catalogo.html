@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="catalogo">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+
+        <section class="section catalogo" data-role="catalogo">
+            <div class="container">
+                <h2 class="catalogo-titulo">Categorías</h2>
+                <div class="cards-grid catalogo-categorias" role="group" aria-label="Filtrar por categoría">
+                    <button class="category-card is-active" type="button" data-filtro="todas" aria-pressed="true">
+                        <span class="category-card-nombre">Todas</span>
+                        <span class="category-card-texto">Ver todos los repuestos.</span>
+                    </button>
+                    {{#each categorias}}
+                    {{>ui/CategoryCard}}
+                    {{/each}}
+                </div>
+
+                <h2 class="catalogo-titulo">Repuestos</h2>
+                <p class="catalogo-estado" role="status" aria-live="polite" data-role="catalogo-estado"></p>
+                <div class="cards-grid" data-role="catalogo-lista">
+                    {{#each productos}}
+                    {{>ui/ProductCard}}
+                    {{/each}}
+                </div>
+            </div>
+        </section>
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>
