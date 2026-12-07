@@ -190,6 +190,123 @@ const productos = [
         categoria: "electrico",
         imagen: "/src/assets/img/productos/sensor-leva.jpg",
         alt: "Sensor de posición del árbol de levas"
+    },
+    {
+        id: "termostato",
+        nombre: "Carcasa de termostato",
+        marca: "Motor diésel/gasolina",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/termostato.jpg",
+        alt: "Carcasa de termostato con sensor y tubos de refrigerante"
+    },
+    {
+        id: "filtro-combustible",
+        nombre: "Filtro de combustible",
+        marca: "Sakura FS-1912",
+        compatibilidad: "Intercambiable con 2L2Z-9155-AB",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/filtro-combustible.jpg",
+        alt: "Filtro de combustible Sakura FS-1912, intercambiable con 2L2Z-9155-AB"
+    },
+    {
+        id: "deposito-refrigerante",
+        nombre: "Depósito de refrigerante",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/deposito-refrigerante.jpg",
+        alt: "Depósito de expansión de refrigerante con tapa"
+    },
+    {
+        id: "bomba-agua-polea",
+        nombre: "Bomba de agua con polea",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/bomba-agua-polea.jpg",
+        alt: "Bomba de agua con polea negra"
+    },
+    {
+        id: "polea-alternador",
+        nombre: "Polea de alternador",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/polea-alternador.jpg",
+        alt: "Polea de alternador de rueda libre"
+    },
+    {
+        id: "tensor-correa-2",
+        nombre: "Tensor de correa",
+        marca: "Ultra-Power",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/tensor-correa-2.jpg",
+        alt: "Tensor de correa Ultra-Power con polea"
+    },
+    {
+        id: "bujia-autolite",
+        nombre: "Bujía Autolite",
+        marca: "Autolite",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "motor",
+        imagen: "/src/assets/img/productos/bujia-autolite.jpg",
+        alt: "Bujía Autolite"
+    },
+    {
+        id: "alternador",
+        nombre: "Alternador",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "electrico",
+        imagen: "/src/assets/img/productos/alternador.jpg",
+        alt: "Alternador con polea de canales"
+    },
+    {
+        id: "alternador-clasico",
+        nombre: "Alternador clásico",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "electrico",
+        imagen: "/src/assets/img/productos/alternador-clasico.jpg",
+        alt: "Alternador clásico con polea de una canal"
+    },
+    {
+        id: "switch-encendido",
+        nombre: "Switch de encendido",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "electrico",
+        imagen: "/src/assets/img/productos/switch-encendido.jpg",
+        alt: "Switch de encendido"
+    },
+    {
+        id: "brazo-control",
+        nombre: "Brazo de control",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "suspension",
+        imagen: "/src/assets/img/productos/brazo-control.jpg",
+        alt: "Brazo de control de suspensión"
+    },
+    {
+        id: "brazo-trasero",
+        nombre: "Brazo de suspensión trasero",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "suspension",
+        imagen: "/src/assets/img/productos/brazo-trasero.jpg",
+        alt: "Brazo de suspensión trasero con bujes"
+    },
+    {
+        id: "cremallera",
+        nombre: "Cremallera de dirección",
+        marca: "Marca por definir",
+        compatibilidad: "Consultar por tu modelo",
+        categoria: "suspension",
+        imagen: "/src/assets/img/productos/cremallera.jpg",
+        alt: "Cremallera de dirección hidráulica"
     }
 ];
 

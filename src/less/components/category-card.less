@@ -1,46 +1,84 @@
 .category-card {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: @space[2];
     height: 100%;
-    padding: @space[4];
+    padding: @space[5] @space[4] @space[4];
+    overflow: hidden;
     text-align: left;
     text-decoration: none;
     color: @secondary-text-color;
     background-color: @neutral[white];
     border: 2px solid @neutral[border];
     .radius(lg);
-    .transition(~"border-color, background-color, box-shadow"; fast);
+    .transition(~"border-color, background-color, box-shadow, transform"; fast);
+
+    // Barra de color superior
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0 0 auto 0;
+        height: 5px;
+        background-color: @accent-color;
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.25s ease;
+    }
 
     &:hover {
         color: @secondary-text-color;
         border-color: @primary-bg-color;
-        .shadow(sm);
+        transform: translateY(-4px);
+        box-shadow: 0 14px 28px rgba(13, 27, 36, 0.14);
+        &::before {
+            transform: scaleX(1);
+        }
+        .category-card-img {
+            color: @primary-text-color;
+            background-color: @primary-bg-color;
+        }
+        .category-card-flecha {
+            transform: translateX(4px);
+        }
     }
 
     &.is-active {
         background-color: @primary-bg-color;
         border-color: @primary-bg-color;
         .on-dark();
+        &::before {
+            transform: scaleX(1);
+        }
         &:hover {
             color: @primary-text-color;
+        }
+        .category-card-img {
+            color: @primary-bg-color;
+            background-color: @accent-color;
         }
         .category-card-nombre,
         .category-card-total {
             color: @accent-color;
         }
+        .category-card-total {
+            border-top-color: rgba(255, 255, 255, 0.25);
+        }
     }
 
     .category-card-img {
-        display: block;
+        display: grid;
+        place-items: center;
         flex: none;
-        width: 4rem;
-        height: 4rem;
-        padding: @space[2];
+        width: 3.75rem;
+        height: 3.75rem;
+        padding: 0.65rem;
+        margin-bottom: @space[1];
         color: @primary-bg-color;
-        background-color: @neutral[white];
-        .radius(md);
+        background-color: fade(@accent-color, 22%);
+        .radius(lg);
+        .transition(~"color, background-color"; fast);
         svg {
             width: 100%;
             height: 100%;
@@ -58,12 +96,25 @@
 
     .category-card-texto {
         font-size: @font-size[small];
+        opacity: 0.85;
     }
 
     .category-card-total {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
         margin-top: auto;
+        padding-top: @space[3];
+        border-top: 1px solid @neutral[border];
         font-size: @font-size[small];
         font-weight: @font-weight[bold];
         color: @accent-text-color;
+    }
+
+    .category-card-flecha {
+        width: 1.1rem;
+        height: 1.1rem;
+        transition: transform 0.2s ease;
     }
 }

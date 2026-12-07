@@ -22,7 +22,10 @@
                                 </span>
                                 <span class="category-card-nombre">Todas</span>
                                 <span class="category-card-texto">Ver todos los repuestos.</span>
-                                <span class="category-card-total">{{totalProductos}}</span>
+                                <span class="category-card-total">
+                                    <span>{{totalProductos}}</span>
+                                    <svg class="category-card-flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                                </span>
                             </a>
                         </li>
                         {{#each categorias}}
@@ -37,7 +40,7 @@
                     {{#each categorias}}
                     <section class="catalogo-seccion" id="{{id}}" data-seccion="{{id}}" aria-labelledby="titulo-{{id}}">
                         <header class="catalogo-seccion-head">
-                            <img class="catalogo-seccion-icono" src="{{imagen}}" alt="" width="48" height="48" loading="lazy">
+                            <span class="catalogo-seccion-icono" aria-hidden="true">{{{icono}}}</span>
                             <div class="catalogo-seccion-texto">
                                 <h2 id="titulo-{{id}}">{{nombre}}</h2>
                                 <p>{{descripcion}}</p>
