@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="contacto">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+
+        <section class="section">
+            <div class="container">
+                <div class="grid">
+                    <div class="row">
+                        <div class="col-12 col-l-5">
+                            <h2>Datos del negocio</h2>
+                            <ul class="contacto-datos">
+                                <li>
+                                    <strong>Teléfono</strong>
+                                    <a href="tel:{{sitio.telefono}}">{{sitio.telefono}}</a>
+                                </li>
+                                <li>
+                                    <strong>Correo</strong>
+                                    <a href="mailto:{{sitio.correo}}">{{sitio.correo}}</a>
+                                </li>
+                                <li>
+                                    <strong>Dirección</strong>
+                                    <span>{{sitio.direccion}}</span>
+                                </li>
+                            </ul>
+                            <h3>Horario de atención</h3>
+                            <dl class="contacto-horarios">
+                                {{#each sitio.horarios}}
+                                <dt>{{dias}}</dt>
+                                <dd>{{horas}}</dd>
+                                {{/each}}
+                            </dl>
+                            <figure class="contacto-imagen">
+                                <img src="/src/assets/img/marca/contacto-equipo.webp" alt="Dos integrantes del equipo de Atlas Repuestos, sonriendo y con camisas del negocio. Texto de la imagen: en Atlas no solo vendemos repuestos, te asesoramos. Tu seguridad es primero." width="900" height="1157" loading="lazy">
+                            </figure>
+                        </div>
+                        <div class="col-12 col-l-7">
+                            <h2 id="formulario-titulo">{{formulario.titulo}}</h2>
+                            <form class="formulario" data-role="formulario" aria-labelledby="formulario-titulo">
+                                {{#each campos}}
+                                {{>ui/FormField}}
+                                {{/each}}
+                                <button class="btn btn-accent" type="submit">{{formulario.boton}}</button>
+                                <p class="formulario-confirmacion" role="status" aria-live="polite" data-role="confirmacion" data-mensaje="{{formulario.confirmacion}}" hidden></p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>

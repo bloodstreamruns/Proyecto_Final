@@ -1,0 +1,21 @@
+<div class="campo" data-role="campo">
+    <label class="campo-etiqueta" for="{{id}}">
+        {{etiqueta}}{{#if requerido}} <span class="campo-requerido" aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span>{{/if}}
+    </label>
+    {{#if ayuda}}
+    <p class="campo-ayuda" id="{{id}}-ayuda">{{ayuda}}</p>
+    {{/if}}
+    {{#if textarea}}
+    <textarea class="campo-control" id="{{id}}" name="{{id}}" rows="{{#if filas}}{{filas}}{{else}}5{{/if}}"{{#if requerido}} required aria-required="true"{{/if}}{{#if minlength}} minlength="{{minlength}}"{{/if}}{{#if maxlength}} maxlength="{{maxlength}}"{{/if}}{{#if placeholder}} placeholder="{{placeholder}}"{{/if}} aria-describedby="{{id}}-error{{#if ayuda}} {{id}}-ayuda{{/if}}" data-role="campo-control"></textarea>
+    {{else if opciones}}
+    <select class="campo-control" id="{{id}}" name="{{id}}"{{#if requerido}} required aria-required="true"{{/if}} aria-describedby="{{id}}-error{{#if ayuda}} {{id}}-ayuda{{/if}}" data-role="campo-control">
+        <option value="">{{#if seleccione}}{{seleccione}}{{else}}Selecciona una opción{{/if}}</option>
+        {{#each opciones}}
+        <option value="{{valor}}">{{texto}}</option>
+        {{/each}}
+    </select>
+    {{else}}
+    <input class="campo-control" type="{{#if tipo}}{{tipo}}{{else}}text{{/if}}" id="{{id}}" name="{{id}}"{{#if requerido}} required aria-required="true"{{/if}}{{#if autocompletar}} autocomplete="{{autocompletar}}"{{/if}}{{#if inputmode}} inputmode="{{inputmode}}"{{/if}}{{#if minlength}} minlength="{{minlength}}"{{/if}}{{#if maxlength}} maxlength="{{maxlength}}"{{/if}}{{#if min}} min="{{min}}"{{/if}}{{#if max}} max="{{max}}"{{/if}}{{#if placeholder}} placeholder="{{placeholder}}"{{/if}} aria-describedby="{{id}}-error{{#if ayuda}} {{id}}-ayuda{{/if}}" data-role="campo-control">
+    {{/if}}
+    <p class="campo-error" id="{{id}}-error" data-role="campo-error"></p>
+</div>

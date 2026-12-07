@@ -1,1 +1,154 @@
+.formulario {
+    padding: @space[5];
+    background-color: @neutral[white];
+    border: @border;
+    .radius(lg);
+    .shadow(sm);
 
+    .mq(tablet, {
+        padding: @space[6];
+    });
+
+    .btn {
+        width: 100%;
+
+        .mq(tablet, {
+            width: auto;
+        });
+    }
+}
+
+.formulario-nota {
+    color: @neutral[muted];
+    font-size: @font-size[small];
+}
+
+.campo {
+    margin-bottom: @space[4];
+}
+
+.campo-etiqueta {
+    display: block;
+    margin-bottom: @space[2];
+    font-weight: @font-weight[medium];
+}
+
+.campo-requerido {
+    color: @error-color;
+    font-weight: @font-weight[bold];
+}
+
+.campo-ayuda {
+    margin-bottom: @space[2];
+    color: @neutral[muted];
+    font-size: @font-size[small];
+}
+
+.campo-control {
+    display: block;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: @space[2] @space[3];
+    color: @secondary-text-color;
+    background-color: @neutral[white];
+    border: 2px solid @neutral[muted];
+    .radius(md);
+    .transition(~"border-color, box-shadow"; fast);
+
+    &:hover {
+        border-color: @primary-bg-color;
+    }
+
+    &:focus-visible {
+        border-color: @primary-bg-color;
+        .focus-ring();
+    }
+}
+
+textarea.campo-control {
+    min-height: 8rem;
+    resize: vertical;
+}
+
+.campo-error {
+    margin: @space[2] 0 0;
+    color: @error-color;
+    font-size: @font-size[small];
+    font-weight: @font-weight[bold];
+
+    &:empty {
+        display: none;
+    }
+}
+
+.campo.tiene-error {
+    .campo-control {
+        border-color: @error-color;
+        border-style: dashed;
+        background-color: fade(@error-color, 6%);
+    }
+}
+
+.formulario-confirmacion {
+    margin: @space[4] 0 0;
+    padding: @space[3] @space[4];
+    color: @success-color;
+    font-weight: @font-weight[bold];
+    background-color: fade(@success-color, 10%);
+    border: 2px solid @success-color;
+    .radius(md);
+
+    &[hidden] {
+        display: none;
+    }
+}
+
+.contacto-datos {
+    margin: 0 0 @space[5];
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: @space[4];
+    }
+
+    strong {
+        color: @neutral[muted];
+        font-size: @font-size[small];
+        letter-spacing: @letter-spacing[wider];
+        text-transform: uppercase;
+    }
+
+    a {
+        overflow-wrap: anywhere;
+    }
+}
+
+.contacto-horarios {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: @space[2] @space[4];
+    margin: 0;
+
+    dt {
+        font-weight: @font-weight[bold];
+    }
+
+    dd {
+        margin: 0;
+    }
+}
+.contacto-imagen {
+    max-width: 24rem;
+    margin: @space[5] 0 0;
+    overflow: hidden;
+    .radius(lg);
+    .shadow(md);
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
