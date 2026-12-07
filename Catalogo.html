@@ -17,14 +17,15 @@
                     <ul class="cards-grid catalogo-categorias">
                         <li>
                             <a class="category-card is-active" href="#todas" data-filtro="todas" aria-current="true">
-                                <span class="category-card-img" aria-hidden="true">
-                                    <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="10" y="10" width="19" height="19" rx="3"/><rect x="35" y="10" width="19" height="19" rx="3"/><rect x="10" y="35" width="19" height="19" rx="3"/><rect x="35" y="35" width="19" height="19" rx="3"/></svg>
-                                </span>
+                                <span class="category-card-icono" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="10" y="10" width="19" height="19" rx="3"/><rect x="35" y="10" width="19" height="19" rx="3"/><rect x="10" y="35" width="19" height="19" rx="3"/><rect x="35" y="35" width="19" height="19" rx="3"/></svg></span>
                                 <span class="category-card-nombre">Todas</span>
-                                <span class="category-card-texto">Ver todos los repuestos.</span>
-                                <span class="category-card-total">
-                                    <span>{{totalProductos}}</span>
-                                    <svg class="category-card-flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                                <span class="category-card-cuerpo">
+                                    <span class="category-card-texto">Ver todos los repuestos.</span>
+                                    <span class="category-card-img">
+                                        <img src="/src/assets/img/categorias/todas.jpg" alt="" loading="lazy">
+                                        <span class="category-card-total">{{totalProductos}}</span>
+                                    </span>
+                                    <span class="category-card-cta">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span>
                                 </span>
                             </a>
                         </li>
@@ -40,7 +41,7 @@
                     {{#each categorias}}
                     <section class="catalogo-seccion" id="{{id}}" data-seccion="{{id}}" aria-labelledby="titulo-{{id}}">
                         <header class="catalogo-seccion-head">
-                            <span class="catalogo-seccion-icono" aria-hidden="true">{{{icono}}}</span>
+                            
                             <div class="catalogo-seccion-texto">
                                 <h2 id="titulo-{{id}}">{{nombre}}</h2>
                                 <p>{{descripcion}}</p>
