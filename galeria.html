@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="galeria">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+        {{#each grupos}}
+        <section class="section{{#if alterno}} section-alt{{/if}}" aria-labelledby="grupo-{{id}}">
+            <div class="container">
+                <h2 id="grupo-{{id}}">{{titulo}}</h2>
+                <p class="gallery-intro">{{descripcion}}</p>
+                <ul class="cards-grid gallery-lista">
+                    {{#each imagenes}}
+                    {{>ui/GalleryItem}}
+                    {{/each}}
+                </ul>
+            </div>
+        </section>
+        {{/each}}
+        <dialog class="lightbox" data-role="lightbox" aria-modal="true" aria-labelledby="lightbox-titulo">
+            <button class="lightbox-control lightbox-cerrar" type="button" data-role="lightbox-cerrar" aria-label="Cerrar vista ampliada">&times;</button>
+            <figure class="lightbox-figura">
+                <img class="lightbox-imagen" data-role="lightbox-imagen" alt="">
+            </figure>
+            <div class="lightbox-pie">
+                <button class="lightbox-control" type="button" data-role="lightbox-anterior" aria-label="Imagen anterior">&#8249;</button>
+                <div class="lightbox-texto" aria-live="polite">
+                    <p class="lightbox-titulo" id="lightbox-titulo" data-role="lightbox-titulo"></p>
+                    <p class="lightbox-contador" data-role="lightbox-contador"></p>
+                </div>
+                <button class="lightbox-control" type="button" data-role="lightbox-siguiente" aria-label="Imagen siguiente">&#8250;</button>
+            </div>
+        </dialog>
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>
