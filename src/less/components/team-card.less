@@ -1,1 +1,79 @@
+.par-tarjetas {
+    display: grid;
+    gap: @space[5];
+    .mq(tablet, {
+        grid-template-columns: repeat(2, 1fr);
+    });
 
+    .card-body h2,
+    .card-body h3 {
+        color: @primary-bg-color;
+    }
+
+    .card-body h2 {
+        font-size: @font-size[h3];
+    }
+}
+
+.presentacion .lead {
+    font-size: @font-size[lead];
+}
+
+.equipo-lista {
+    grid-template-columns: ~"repeat(auto-fit, minmax(min(100%, 16rem), 1fr))";
+}
+
+.valores-lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.valor-card {
+    border-top: 4px solid @accent-color;
+
+    h3 {
+        font-size: @font-size[h4];
+        color: @primary-bg-color;
+    }
+}
+
+.equipo-intro {
+    max-width: 60ch;
+    margin-bottom: @space[5];
+    color: @neutral[muted];
+}
+
+.team-card {
+    padding: @space[5];
+    background-color: @neutral[white];
+    border: @border;
+    border-top: 4px solid @accent-color;
+    .radius(lg);
+    .shadow(sm);
+
+    .team-foto {
+        width: 8rem;
+        height: 8rem;
+        margin-bottom: @space[4];
+        object-fit: cover;
+        border: 4px solid @neutral[surface];
+        .radius(pill);
+    }
+
+    .team-rol {
+        margin-bottom: @space[1];
+        font-size: @font-size[h5];
+        color: @primary-bg-color;
+    }
+
+    .team-nombre {
+        margin-bottom: @space[2];
+        font-weight: @font-weight[bold];
+    }
+
+    .team-descripcion {
+        margin-bottom: 0;
+        color: @neutral[muted];
+    }
+}

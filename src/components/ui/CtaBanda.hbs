@@ -1,0 +1,11 @@
+<section class="cta-banda" aria-labelledby="cta-titulo">
+    <div class="container">
+        <h2 id="cta-titulo">{{cta.titulo}}</h2>
+        <p>{{cta.texto}}</p>
+        <div class="cta-banda-acciones">
+            {{#each cta.acciones}}
+            <a class="btn {{clase}}" href="{{href}}">{{texto}}</a>
+            {{/each}}
+        </div>
+    </div>
+</section>

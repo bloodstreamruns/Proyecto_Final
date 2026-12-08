@@ -1,30 +1,53 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
+
 <head>
-  {{>layout/Head}}
+    {{>layout/Head}}
 </head>
+
 <body data-pagina="como-comprar">
-  {{>layout/Header}}
-  <main id="contenido">
-    {{>layout/PageHero}}
-    <section class="section">
-      <div class="container">
-        <h2 class="text-center">{{pasosTitulo}}</h2>
-        <ol class="cards-grid pasos-lista">
-          {{#each pasos}}
-            {{>ui/StepCard}}
-          {{/each}}
-        </ol>
-      </div>
-    </section>
-    <section class="section paso-cta">
-      <div class="container-narrow text-center">
-        <h2>{{ayuda.titulo}}</h2>
-        <p>{{ayuda.texto}}</p>
-        <a class="btn btn-accent" href="{{ayuda.boton.enlace}}">{{ayuda.boton.texto}}</a>
-      </div>
-    </section>
-  </main>
-  {{>layout/Footer}}
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+        <section class="section" aria-labelledby="pasos-titulo">
+            <div class="container">
+                <h2 id="pasos-titulo">{{pasosIntro.titulo}}</h2>
+                <p class="pasos-intro">{{pasosIntro.texto}}</p>
+                <ol class="steps-lista">
+                    {{#each pasos}}
+                    {{>ui/StepCard}}
+                    {{/each}}
+                </ol>
+            </div>
+        </section>
+        <section class="section section-alt" aria-labelledby="preparar-titulo">
+            <div class="container">
+                <div class="par-tarjetas">
+                    <article class="card">
+                        <div class="card-body">
+                            <h2 id="preparar-titulo">{{preparar.titulo}}</h2>
+                            <p>{{preparar.texto}}</p>
+                            <ul class="checklist">
+                                {{#each preparar.items}}
+                                <li>{{this}}</li>
+                                {{/each}}
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-body">
+                            <h2>{{ayuda.titulo}}</h2>
+                            <p>{{ayuda.texto}}</p>
+                            <p><a href="faq.html">Ver preguntas frecuentes</a></p>
+                            <p><a href="contacto.html">Escribirnos</a></p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        {{>ui/CtaBanda}}
+    </main>
+    {{>layout/Footer}}
 </body>
+
 </html>

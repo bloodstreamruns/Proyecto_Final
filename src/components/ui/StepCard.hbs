@@ -1,5 +1,10 @@
-<li class="paso-card" data-role="paso">
-  <span class="paso-numero" aria-hidden="true">{{numero}}</span>
-  <h3 class="paso-titulo">{{titulo}}</h3>
-  <p class="paso-texto">{{texto}}</p>
+<li class="step-card">
+    <span class="step-numero" aria-hidden="true">{{numero}}</span>
+    <div class="step-contenido">
+        <h3>{{titulo}}</h3>
+        <p>{{texto}}</p>
+        {{#if enlace}}
+        <a class="step-enlace" href="{{enlace}}">{{enlaceTexto}}</a>
+        {{/if}}
+    </div>
 </li>
