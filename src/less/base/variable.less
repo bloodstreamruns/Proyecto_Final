@@ -1,0 +1,123 @@
+@neutral: {
+    white: #ffffff;
+    light: #f2f5f7;
+    surface: #e3e9ed;
+    border: #c3ced5;
+    muted: #56636b;
+    dark: #0d1b24;
+    black: #000000;
+}
+
+@primary-text-color: @neutral[light];
+@primary-bg-color: #053f52;
+
+@secondary-text-color: @neutral[dark];
+@secondary-bg-color: @neutral[light];
+
+@alternate-bg-color: #021f31;
+
+@accent-color: #fbbf00;
+@accent-text-color: darken(@accent-color, 22%);
+
+@success-color: #17763f;
+@error-color: #c0392b;
+@warning-color: #e67e22;
+@info-color: #18698c;
+
+@link-color: @primary-bg-color;
+@link-hover-color: darken(@primary-bg-color, 8%);
+
+@font-family: {
+    display: "Oswald", "Arial Narrow", "Roboto Condensed", Impact, sans-serif;
+    body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Cantarell, sans-serif;
+    mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@font-size: {
+    small: 0.875rem;
+    base: 1rem;
+    lead: ~"clamp(1.0625rem, 1rem + 0.3vw, 1.25rem)";
+    h6: 1rem;
+    h5: 1.125rem;
+    h4: ~"clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem)";
+    h3: ~"clamp(1.5rem, 1.3rem + 0.8vw, 2rem)";
+    h2: ~"clamp(1.875rem, 1.5rem + 1.5vw, 2.75rem)";
+    h1: ~"clamp(2.25rem, 1.7rem + 2.5vw, 3.75rem)";
+}
+
+@font-weight: {
+    regular: 400;
+    medium: 500;
+    bold: 700;
+    black: 800;
+}
+
+@line-height: {
+    tight: 1.15;
+    snug: 1.35;
+    base: 1.6;
+}
+
+@letter-spacing: {
+    normal: 0;
+    wide: 0.03em;
+    wider: 0.08em;
+}
+
+@space: {
+    0: 0;
+    1: 0.25rem;
+    2: 0.5rem;
+    3: 0.75rem;
+    4: 1rem;
+    5: 1.5rem;
+    6: 2rem;
+    7: 3rem;
+    8: 4rem;
+}
+
+@section-space: ~"clamp(3rem, 2rem + 4vw, 6rem)";
+
+@radius: {
+    sm: 4px;
+    md: 8px;
+    lg: 16px;
+    pill: 999px;
+}
+
+@shadow: {
+    sm: 0 1px 3px fade(@alternate-bg-color, 18%);
+    md: 0 4px 12px fade(@alternate-bg-color, 20%);
+    lg: 0 12px 32px fade(@alternate-bg-color, 28%);
+}
+
+@border-width: 1px;
+@border: @border-width solid @neutral[border];
+
+@duration: {
+    fast: 0.15s;
+    base: 0.3s;
+    slow: 0.7s;
+}
+
+@easing: ease;
+
+@z-index: {
+    base: 1;
+    dropdown: 100;
+    sticky: 200;
+    overlay: 300;
+    modal: 400;
+    toast: 500;
+}
+
+@breaks: {
+    wide: 1400px;
+    desktop: 1024px;
+    tablet: 700px;
+    mobile: 0px;
+}
+
+@container-max: ceil(@breaks[desktop] * 1.15);
+@container-narrow: 760px;
+@container-padding: @space[4];
