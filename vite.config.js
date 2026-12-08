@@ -19,7 +19,7 @@ function obtenerHtmlFiles() {
 
 export default defineConfig({
     appType: 'mpa',
-    base: './',
+    base: process.env.BASE_PATH ?? '/',
     build: {
         rolldownOptions: {
             input: obtenerHtmlFiles()
