@@ -1,3 +1,5 @@
+import '../less/style.less';
+
 import './modules/nav.js';
 import './modules/catalogo-filtro.js';
 import './modules/galeria-lightbox.js';
@@ -9,3 +11,4 @@ const cargarPagina = paginas[`./pages/${document.body.dataset.pagina}.js`];
 if (cargarPagina) {
     cargarPagina();
 }
+
