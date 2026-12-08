@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizaciones | Atlas Repuestos</title>
+    <meta name="description" content="Pide el precio de un repuesto para tu auto. Indícanos tu vehículo, el repuesto y la cantidad.">
+    <meta name="theme-color" content="#053f52">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">  <script type="module" crossorigin src="./assets/main-BI7t1Hsb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/main-Bo_yZbQn.css">
+</head>
+
+<body data-pagina="cotizaciones">
+    <header class="site-header" data-role="site-header">
+        <a class="skip-link" href="#contenido">Saltar al contenido</a>
+        <div class="container site-header-bar">
+            <a class="brand" href="index.html" aria-label="Atlas Repuestos, inicio">
+                <span class="brand-nombre">Atlas</span>
+                <span class="brand-sub">Repuestos</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-role="nav-toggle">
+                <span class="visually-hidden">Abrir menú</span>
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+            <nav id="menu-principal" class="site-nav" aria-label="Principal" data-role="site-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="como-comprar.html">Cómo comprar</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="cotizaciones.html" class="nav-cta" aria-current="page">Cotizar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>    <main id="contenido">
+        <section class="hero">
+            <div class="container">
+                <h1>Pide tu cotización</h1>
+                <p class="lead">Dinos qué repuesto necesitas y para qué vehículo, y te enviamos el precio.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="grid">
+                    <div class="row">
+                        <div class="col-12 col-l-8">
+                            <h2 id="formulario-titulo">Datos de tu cotización</h2>
+                            <p class="formulario-nota">Los campos con asterisco (*) son obligatorios.</p>
+                            <form class="formulario" data-role="formulario" aria-labelledby="formulario-titulo">
+                                <div class="campo" data-role="campo">
+                                    <label class="campo-etiqueta" for="nombre">
+                                        Nombre completo <span class="campo-requerido" aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span>
+                                    </label>
+                                    <input class="campo-control" type="text" id="nombre" name="nombre" required aria-required="true" autocomplete="name" minlength="3" aria-describedby="nombre-error" data-role="campo-control">
+                                        <p class="campo-error" id="nombre-error" data-role="campo-error"></p>
+                                </div>                                <div class="campo" data-role="campo">
+                                    <label class="campo-etiqueta" for="contacto">
+                                        Teléfono o correo para responderte <span class="campo-requerido" aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span>
+                                    </label>
+                                    <input class="campo-control" type="text" id="contacto" name="contacto" required aria-required="true" minlength="8" aria-describedby="contacto-error" data-role="campo-control">
+                                        <p class="campo-error" id="contacto-error" data-role="campo-error"></p>
+                                </div>                                <div class="campo" data-role="campo">
+                                    <label class="campo-etiqueta" for="vehiculo">
+                                        Vehículo <span class="campo-requerido" aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span>
+                                    </label>
+                                    <p class="campo-ayuda" id="vehiculo-ayuda">Marca, modelo y año. Por ejemplo: Toyota Corolla 2012.</p>
+                                    <input class="campo-control" type="text" id="vehiculo" name="vehiculo" required aria-required="true" minlength="4" aria-describedby="vehiculo-error vehiculo-ayuda" data-role="campo-control">
+                                        <p class="campo-error" id="vehiculo-error" data-role="campo-error"></p>
+                                </div>                                <div class="campo" data-role="campo">
+                                    <label class="campo-etiqueta" for="repuesto">
+                                        Repuesto <span class="campo-requerido" aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span>
+                                    </label>
+                                    <select class="campo-control" id="repuesto" name="repuesto" required aria-required="true" aria-describedby="repuesto-error" data-role="campo-control">
+                                        <option value="">Selecciona un repuesto</option>
+                                        <option value="disco-freno">Disco de freno con caliper</option>
+                                        <option value="pastillas-freno">Pastillas de freno</option>
+                                        <option value="bujia">Bujía</option>
+                                        <option value="aceite-diesel">Aceite de motor diésel SAE 15W-40</option>
+                                        <option value="filtros">Filtros de aire</option>
+                                        <option value="filtro-aceite">Filtro de aceite</option>
+                                        <option value="bomba-agua">Bomba de agua</option>
+                                        <option value="soporte-motor">Soporte de motor</option>
+                                        <option value="tensor-correa">Tensor de correa</option>
+                                        <option value="polea">Polea tensora</option>
+                                        <option value="cuerpo-aceleracion">Cuerpo de aceleración</option>
+                                        <option value="metales-bancada">Metales de bancada (juego)</option>
+                                        <option value="balinera">Balinera (rodamiento)</option>
+                                        <option value="amortiguador">Amortiguador delantero</option>
+                                        <option value="bobina-encendido">Bobina de encendido</option>
+                                        <option value="sensor-detonacion">Sensor de detonación</option>
+                                        <option value="sensor-flujo-aire">Sensor de flujo de aire</option>
+                                        <option value="sensor-aceleracion">Sensor de aceleración</option>
+                                        <option value="sensor-oxigeno">Sensor de oxígeno</option>
+                                        <option value="sensor-velocidad">Sensor de velocidad</option>
+                                        <option value="sensor-leva">Sensor de leva</option>
+                                        <option value="termostato">Carcasa de termostato</option>
+                                        <option value="filtro-combustible">Filtro de combustible</option>
+                                        <option value="deposito-refrigerante">Depósito de refrigerante</option>
+                                        <option value="bomba-agua-polea">Bomba de agua con polea</option>
+                                        <option value="polea-alternador">Polea de alternador</option>
+                                        <option value="tensor-correa-2">Tensor de correa</option>
+                                        <option value="bujia-autolite">Bujía Autolite</option>
+                                        <option value="alternador">Alternador</option>
+                                        <option value="alternador-clasico">Alternador clásico</option>
+                                        <option value="switch-encendido">Switch de encendido</option>
+                                        <option value="brazo-control">Brazo de control</option>
+                                        <option value="brazo-trasero">Brazo de suspensión trasero</option>
+                                        <option value="cremallera">Cremallera de dirección</option>
+                                    </select>
+                                    <p class="campo-error" id="repuesto-error" data-role="campo-error"></p>
+                                </div>                                <div class="campo" data-role="campo">
+                                    <label class="campo-etiqueta" for="cantidad">
+                                        Cantidad <span class="campo-requerido" aria-hidden="true">*</span><span class="visually-hidden">(obligatorio)</span>
+                                    </label>
+                                    <input class="campo-control" type="number" id="cantidad" name="cantidad" required aria-required="true" inputmode="numeric" min="1" max="99" aria-describedby="cantidad-error" data-role="campo-control">
+                                        <p class="campo-error" id="cantidad-error" data-role="campo-error"></p>
+                                </div>                                <button class="btn btn-accent" type="submit">Solicitar cotización</button>
+                                <p class="formulario-confirmacion" role="status" aria-live="polite" data-role="confirmacion" data-mensaje="¡Gracias! Recibimos tu solicitud y te enviaremos la cotización pronto." hidden></p>
+                            </form>
+                        </div>
+                        <div class="col-12 col-l-4">
+                            <h2>¿Prefieres hablar con nosotros?</h2>
+                            <p>Llámanos o escríbenos y te ayudamos a encontrar el repuesto para tu auto.</p>
+                            <ul class="contacto-datos">
+                                <li>
+                                    <strong>Teléfono</strong>
+                                    <a href="tel:9251-9209">9251-9209</a>
+                                </li>
+                                <li>
+                                    <strong>Correo</strong>
+                                    <a href="mailto:atlasrepuestossps@gmail.com">atlasrepuestossps@gmail.com</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container site-footer-grid">
+            <div class="site-footer-marca">
+                <p class="brand-nombre">Atlas <span class="brand-sub">Repuestos</span></p>
+                <p>Emprendimiento familiar dedicado a la venta de repuestos para autos.</p>
+            </div>
+            <nav aria-label="Mapa del sitio">
+                <h2 class="site-footer-titulo">Navegación</h2>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="como-comprar.html">Cómo comprar</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="cotizaciones.html">Cotizar</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="site-footer-legal">
+            <div class="container">
+                <small>&copy; 2026 Atlas Repuestos. Todos los derechos reservados.</small>
+            </div>
+        </div>
+    </footer></body>
+
+</html>

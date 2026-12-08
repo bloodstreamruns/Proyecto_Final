@@ -1,0 +1,1 @@
+import{t as e}from"./validacion-DmmD3qro.js";var t=document.querySelector(`[data-role="formulario"]`);t&&e(t);
