@@ -1,0 +1,10 @@
+<article class="equipo-card" data-role="integrante">
+  {{#if foto}}
+    <img class="equipo-foto" src="{{foto}}" alt="{{alt}}" width="160" height="160" loading="lazy">
+  {{else}}
+    <span class="equipo-iniciales" aria-hidden="true">{{iniciales}}</span>
+  {{/if}}
+  <h3 class="equipo-nombre">{{nombre}}</h3>
+  <p class="equipo-rol">{{rol}}</p>
+  <p class="equipo-descripcion">{{descripcion}}</p>
+</article>

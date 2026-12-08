@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  {{>layout/Head}}
+</head>
+<body data-pagina="nosotros">
+  {{>layout/Header}}
+  <main id="contenido">
+    {{>layout/PageHero}}
+    <section class="section">
+      <div class="container-narrow">
+        <h2>{{historia.titulo}}</h2>
+        {{#each historia.parrafos}}
+          <p>{{this}}</p>
+        {{/each}}
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid">
+          <div class="row">
+            <div class="col-12 col-m-6">
+              <article class="card">
+                <div class="card-body">
+                  <h2>{{mision.titulo}}</h2>
+                  <p>{{mision.texto}}</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-m-6">
+              <article class="card">
+                <div class="card-body">
+                  <h2>{{vision.titulo}}</h2>
+                  <p>{{vision.texto}}</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <h2 class="text-center">{{equipoTitulo}}</h2>
+        <p class="text-center">{{equipoTexto}}</p>
+        <div class="cards-grid">
+          {{#each equipo}}
+            {{>ui/TeamCard}}
+          {{/each}}
+        </div>
+      </div>
+    </section>
+  </main>
+  {{>layout/Footer}}
+</body>
+</html>
