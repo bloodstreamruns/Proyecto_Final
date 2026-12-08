@@ -1,3 +1,7 @@
 import { iniciarFormulario } from '../modules/validacion.js';
 
-iniciarFormulario(document.querySelector('[data-role="formulario"]'));
+const formulario = document.querySelector('[data-role="formulario"]');
+
+if (formulario) {
+    iniciarFormulario(formulario);
+}
