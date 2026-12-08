@@ -1,15 +1,13 @@
-<article class="blog-card{{#if post_featured}} is-featured{{/if}}" data-category="{{post_category_slug}}">
-    <figure class="blog-card-media">
-        <img src="{{post_img_url}}" alt="{{post_img_alt}}" loading="lazy" decoding="async" />
+<article class="card blog-card" id="{{id}}">
+    <figure class="card-media">
+        <img src="{{imagen}}" alt="{{alt}}" width="400" height="300" loading="lazy">
     </figure>
-    <div class="blog-card-body">
-        <p class="blog-card-category">{{post_category}}</p>
-        <h3 class="blog-card-title">{{post_title}}</h3>
-        <p class="blog-card-excerpt">{{post_excerpt}}</p>
+    <div class="card-body">
+        <time class="blog-card-fecha" datetime="{{fecha}}">{{fechaTexto}}</time>
+        <h3 class="blog-card-titulo">{{titulo}}</h3>
+        <p class="blog-card-resumen">{{resumen}}</p>
     </div>
-    <footer class="blog-card-meta">
-        <span>{{post_author}}</span>
-        <time datetime="{{post_date}}">{{post_date_label}}</time>
-        <span>{{post_read_time}}</span>
-    </footer>
+    <div class="card-footer">
+        <a class="btn btn-outline btn-block" href="{{enlace}}">Ver repuestos<span class="visually-hidden"> de {{titulo}}</span></a>
+    </div>
 </article>

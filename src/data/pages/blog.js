@@ -1,7 +1,11 @@
-import entradas from '../entradas.js';
+import entradas from "../entradas.js";
 
 export default {
-    entradas,
-    destacada: entradas.find((entrada) => entrada.post_featured),
-    recientes: entradas.filter((entrada) => !entrada.post_featured)
+    titulo: "Blog",
+    descripcion: "Consejos de mantenimiento y novedades de Atlas Repuestos para cuidar tu vehículo.",
+    hero: {
+        titulo: "Blog de Atlas Repuestos",
+        texto: "Consejos de mantenimiento y novedades para que tu vehículo se mantenga en buen estado."
+    },
+    entradas
 };

@@ -1,1 +1,18 @@
+.blog-card {
+    .blog-card-fecha {
+        display: block;
+        margin-bottom: @space[2];
+        font-size: @font-size[small];
+        color: @neutral[muted];
+    }
 
+    .blog-card-titulo {
+        margin-bottom: @space[2];
+        font-size: @font-size[h5];
+    }
+
+    .blog-card-resumen {
+        margin-bottom: 0;
+        .line-clamp(3);
+    }
+}
