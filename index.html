@@ -8,7 +8,99 @@
 <body data-pagina="index">
     {{>layout/Header}}
     <main id="contenido">
-        {{>layout/PageHero}}
+        <section class="home-hero" aria-labelledby="home-titulo">
+            <div class="container home-hero-grid">
+                <div class="home-hero-texto">
+                    <p class="home-etiqueta">{{etiqueta}}</p>
+                    <h1 id="home-titulo">{{hero.titulo}}</h1>
+                    <p class="lead">{{hero.texto}}</p>
+                    <div class="home-hero-acciones">
+                        {{#each acciones}}
+                        <a class="btn {{clase}}" href="{{href}}">{{texto}}</a>
+                        {{/each}}
+                    </div>
+                </div>
+                <div class="home-insignia" aria-hidden="true">
+                    <span class="home-insignia-ovalo">Atlas</span>
+                    <span class="home-insignia-sub">Repuestos</span>
+                </div>
+            </div>
+        </section>
+        <div class="home-secciones">
+            <section class="section" aria-labelledby="ventajas-titulo">
+                <div class="container">
+                    <div class="home-encabezado">
+                        <h2 id="ventajas-titulo">{{ventajas.titulo}}</h2>
+                    </div>
+                    <ul class="ventajas">
+                        {{#each ventajas.items}}
+                        <li class="ventaja">
+                            <h3>{{titulo}}</h3>
+                            <p>{{texto}}</p>
+                        </li>
+                        {{/each}}
+                    </ul>
+                </div>
+            </section>
+            {{#if categorias.length}}
+            <section class="section" aria-labelledby="categorias-titulo">
+                <div class="container">
+                    <div class="home-encabezado">
+                        <h2 id="categorias-titulo">{{secciones.categorias.titulo}}</h2>
+                    </div>
+                    <div class="cards-grid">
+                        {{#each categorias}}
+                        {{>ui/CategoryCard}}
+                        {{/each}}
+                    </div>
+                </div>
+            </section>
+            {{/if}}
+            {{#if productosDestacados.length}}
+            <section class="section" aria-labelledby="productos-titulo">
+                <div class="container">
+                    <div class="home-encabezado">
+                        <h2 id="productos-titulo">{{secciones.productos.titulo}}</h2>
+                        <a class="btn btn-outline" href="catalogo.html">{{secciones.productos.enlace}}</a>
+                    </div>
+                    <div class="cards-grid">
+                        {{#each productosDestacados}}
+                        {{>ui/ProductCard}}
+                        {{/each}}
+                    </div>
+                </div>
+            </section>
+            {{/if}}
+            <section class="section" aria-labelledby="pasos-titulo">
+                <div class="container">
+                    <div class="home-encabezado">
+                        <h2 id="pasos-titulo">{{secciones.pasos.titulo}}</h2>
+                        <a class="btn btn-outline" href="como-comprar.html">{{secciones.pasos.enlace}}</a>
+                    </div>
+                    <ol class="steps-lista">
+                        {{#each pasos}}
+                        {{>ui/StepCard}}
+                        {{/each}}
+                    </ol>
+                </div>
+            </section>
+            {{#if entradasRecientes.length}}
+            <section class="section" aria-labelledby="novedades-titulo">
+                <div class="container">
+                    <div class="home-encabezado">
+                        <h2 id="novedades-titulo">{{secciones.novedades.titulo}}</h2>
+                        <a class="btn btn-outline" href="blog.html">{{secciones.novedades.enlace}}</a>
+                    </div>
+                    <div class="cards-grid">
+                        {{#each entradasRecientes}}
+                        {{>ui/BlogCard}}
+                        {{/each}}
+                    </div>
+                </div>
+            </section>
+            {{/if}}
+        </div>
+        {{>ui/CtaBanda}}
     </main>
     {{>layout/Footer}}
 </body>
