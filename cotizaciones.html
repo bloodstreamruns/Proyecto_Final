@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="cotizaciones">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+
+        <section class="section">
+            <div class="container">
+                <div class="grid">
+                    <div class="row">
+                        <div class="col-12 col-l-8">
+                            <h2 id="formulario-titulo">{{formulario.titulo}}</h2>
+                            <p class="formulario-nota">Los campos con asterisco (*) son obligatorios.</p>
+                            <form class="formulario" data-role="formulario" aria-labelledby="formulario-titulo">
+                                {{#each campos}}
+                                {{>ui/FormField}}
+                                {{/each}}
+                                <button class="btn btn-accent" type="submit">{{formulario.boton}}</button>
+                                <p class="formulario-confirmacion" role="status" aria-live="polite" data-role="confirmacion" data-mensaje="{{formulario.confirmacion}}" hidden></p>
+                            </form>
+                        </div>
+                        <div class="col-12 col-l-4">
+                            <h2>¿Prefieres hablar con nosotros?</h2>
+                            <p>Llámanos o escríbenos y te ayudamos a encontrar el repuesto para tu auto.</p>
+                            <ul class="contacto-datos">
+                                <li>
+                                    <strong>Teléfono</strong>
+                                    <a href="tel:{{sitio.telefono}}">{{sitio.telefono}}</a>
+                                </li>
+                                <li>
+                                    <strong>Correo</strong>
+                                    <a href="mailto:{{sitio.correo}}">{{sitio.correo}}</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>

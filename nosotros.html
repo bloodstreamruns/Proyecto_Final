@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="nosotros">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+        <section class="section" aria-labelledby="presentacion-titulo">
+            <div class="container container-narrow presentacion">
+                <h2 id="presentacion-titulo">{{presentacion.titulo}}</h2>
+                {{#each presentacion.parrafos}}
+                <p{{#if @first}} class="lead"{{/if}}>{{this}}</p>
+                {{/each}}
+            </div>
+        </section>
+        <section class="section section-alt" aria-labelledby="mision-titulo">
+            <div class="container">
+                <h2 class="visually-hidden" id="mision-titulo">Misión y visión</h2>
+                <div class="par-tarjetas">
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>{{mision.titulo}}</h3>
+                            <p>{{mision.texto}}</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>{{vision.titulo}}</h3>
+                            <p>{{vision.texto}}</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section" aria-labelledby="valores-titulo">
+            <div class="container">
+                <h2 id="valores-titulo">{{valores.titulo}}</h2>
+                <ul class="cards-grid valores-lista">
+                    {{#each valores.items}}
+                    <li class="card valor-card">
+                        <div class="card-body">
+                            <h3>{{titulo}}</h3>
+                            <p>{{texto}}</p>
+                        </div>
+                    </li>
+                    {{/each}}
+                </ul>
+            </div>
+        </section>
+        <section class="section section-alt" aria-labelledby="equipo-titulo">
+            <div class="container">
+                <h2 id="equipo-titulo">{{equipo.titulo}}</h2>
+                <p class="equipo-intro">{{equipo.texto}}</p>
+                <div class="cards-grid equipo-lista">
+                    {{#each equipo.miembros}}
+                    {{>ui/TeamCard}}
+                    {{/each}}
+                </div>
+            </div>
+        </section>
+        {{>ui/CtaBanda}}
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>

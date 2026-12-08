@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="faq">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+        <section class="section">
+            <div class="container container-narrow">
+                <nav aria-label="Temas de preguntas frecuentes">
+                    <ul class="faq-temas">
+                        {{#each grupos}}
+                        <li><a href="#{{id}}">{{titulo}}</a></li>
+                        {{/each}}
+                    </ul>
+                </nav>
+                {{#each grupos}}
+                <section class="faq-grupo" aria-labelledby="{{id}}">
+                    <h2 id="{{id}}">{{titulo}}</h2>
+                    {{#each preguntas}}
+                    {{>ui/FaqItem}}
+                    {{/each}}
+                </section>
+                {{/each}}
+                <aside class="faq-cta">
+                    <h2>¿No encontraste tu respuesta?</h2>
+                    <p>Escríbenos o pide tu cotización y te ayudamos a encontrar el repuesto correcto.</p>
+                    <div class="faq-cta-acciones">
+                        <a class="btn" href="contacto.html">Contactar</a>
+                        <a class="btn btn-accent" href="cotizaciones.html">Cotizar un repuesto</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>

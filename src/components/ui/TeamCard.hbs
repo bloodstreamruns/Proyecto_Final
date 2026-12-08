@@ -1,0 +1,10 @@
+<article class="team-card">
+    {{#if foto}}
+    <img class="team-foto" src="{{foto}}" alt="{{alt}}" width="160" height="160" loading="lazy">
+    {{/if}}
+    <h3 class="team-rol">{{rol}}</h3>
+    {{#if nombre}}
+    <p class="team-nombre">{{nombre}}</p>
+    {{/if}}
+    <p class="team-descripcion">{{descripcion}}</p>
+</article>

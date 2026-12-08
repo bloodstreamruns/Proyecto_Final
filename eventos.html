@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="eventos">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+
+        <section class="section eventos">
+            <div class="container">
+                <h2 class="visually-hidden">Lista de eventos</h2>
+                <div class="cards-grid">
+                    {{#each eventos}}
+                    {{>ui/EventCard}}
+                    {{/each}}
+                </div>
+                <p class="eventos-nota">
+                    ¿Tienes dudas sobre un evento? Llámanos al
+                    <a href="tel:{{sitio.telefono}}">{{sitio.telefono}}</a>
+                    o visita la página de <a href="contacto.html">contacto</a>.
+                </p>
+            </div>
+        </section>
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>

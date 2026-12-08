@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    {{>layout/Head}}
+</head>
+
+<body data-pagina="catalogo">
+    {{>layout/Header}}
+    <main id="contenido">
+        {{>layout/PageHero}}
+
+        <section class="section catalogo" data-role="catalogo">
+            <div class="container">
+                <nav aria-label="Categorías del catálogo">
+                    <h2 class="catalogo-titulo">Categorías</h2>
+                    <ul class="cards-grid catalogo-categorias">
+                        <li>
+                            <a class="category-card is-active" href="#todas" data-filtro="todas" aria-current="true">
+                                <span class="category-card-icono" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="10" y="10" width="19" height="19" rx="3"/><rect x="35" y="10" width="19" height="19" rx="3"/><rect x="10" y="35" width="19" height="19" rx="3"/><rect x="35" y="35" width="19" height="19" rx="3"/></svg></span>
+                                <span class="category-card-nombre">Todas</span>
+                                <span class="category-card-cuerpo">
+                                    <span class="category-card-texto">Ver todos los repuestos.</span>
+                                    <span class="category-card-img">
+                                        <img src="/src/assets/img/categorias/todas.svg" alt="" loading="lazy">
+                                        <span class="category-card-total">{{totalProductos}}</span>
+                                    </span>
+                                    <span class="category-card-cta">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span>
+                                </span>
+                            </a>
+                        </li>
+                        {{#each categorias}}
+                        <li>{{>ui/CategoryCard}}</li>
+                        {{/each}}
+                    </ul>
+                </nav>
+
+                <p class="catalogo-estado" role="status" aria-live="polite" data-role="catalogo-estado"></p>
+
+                <div class="catalogo-lista" data-role="catalogo-lista">
+                    {{#each categorias}}
+                    <section class="catalogo-seccion" id="{{id}}" data-seccion="{{id}}" aria-labelledby="titulo-{{id}}">
+                        <header class="catalogo-seccion-head">
+                            
+                            <div class="catalogo-seccion-texto">
+                                <h2 id="titulo-{{id}}">{{nombre}}</h2>
+                                <p>{{descripcion}}</p>
+                            </div>
+                            <span class="catalogo-seccion-total">{{etiqueta}}</span>
+                        </header>
+                        <div class="cards-grid">
+                            {{#each productos}}
+                            {{>ui/ProductCard}}
+                            {{/each}}
+                        </div>
+                    </section>
+                    {{/each}}
+                </div>
+            </div>
+        </section>
+    </main>
+    {{>layout/Footer}}
+</body>
+
+</html>

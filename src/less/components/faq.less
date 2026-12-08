@@ -1,0 +1,106 @@
+.faq-temas {
+    .flexbox(row; flex-start; center; wrap);
+    gap: @space[2];
+    margin: 0 0 @space[7];
+    padding: 0;
+    list-style: none;
+
+    a {
+        display: inline-block;
+        padding: @space[2] @space[4];
+        font-family: @font-family[display];
+        font-weight: @font-weight[medium];
+        letter-spacing: @letter-spacing[wide];
+        text-transform: uppercase;
+        text-decoration: none;
+        border: 2px solid @primary-bg-color;
+        .radius(pill);
+        .transition(~"background-color, color"; fast);
+
+        &:hover {
+            background-color: @primary-bg-color;
+            color: @primary-text-color;
+        }
+    }
+}
+
+.faq-grupo {
+    margin-bottom: @space[7];
+
+    h2 {
+        margin-bottom: @space[4];
+        font-size: @font-size[h3];
+    }
+}
+
+.faq-item {
+    margin-bottom: @space[3];
+    overflow: hidden;
+    background-color: @neutral[white];
+    border: @border;
+    .radius(md);
+
+    summary {
+        .flexbox(row; space-between; center);
+        gap: @space[4];
+        min-height: 3.5rem;
+        padding: @space[3] @space[4];
+        font-weight: @font-weight[bold];
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::after {
+            content: "+";
+            flex-shrink: 0;
+            font-size: 1.75rem;
+            line-height: 1;
+            color: @primary-bg-color;
+            .transition(transform; base);
+        }
+
+        &:hover {
+            background-color: @neutral[light];
+        }
+
+        &:focus-visible {
+            outline-offset: -4px;
+        }
+    }
+
+    &[open] {
+        border-color: @primary-bg-color;
+
+        summary::after {
+            transform: rotate(45deg);
+        }
+    }
+
+    .faq-respuesta {
+        padding: 0 @space[4] @space[4];
+        color: @neutral[muted];
+
+        > :last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+.faq-cta {
+    padding: @space[6] @space[5];
+    text-align: center;
+    background-color: @neutral[surface];
+    .radius(lg);
+
+    h2 {
+        font-size: @font-size[h3];
+    }
+
+    .faq-cta-acciones {
+        .flexbox(row; center; center; wrap);
+        gap: @space[3];
+    }
+}
