@@ -1,0 +1,17 @@
+<article class="card event-card" id="{{id}}">
+    {{#if imagen}}
+    <figure class="card-media">
+        <img src="{{imagen}}" alt="{{alt}}" width="400" height="300" loading="lazy">
+    </figure>
+    {{/if}}
+    <div class="card-body">
+        <p class="event-card-tipo">{{tipo}}</p>
+        <h3 class="event-card-titulo">{{titulo}}</h3>
+        <p class="event-card-dato"><span class="event-card-etiqueta">Fecha:</span> <time datetime="{{fecha}}">{{fechaTexto}}</time></p>
+        <p class="event-card-dato"><span class="event-card-etiqueta">Lugar:</span> {{lugar}}</p>
+        <p class="event-card-descripcion">{{descripcion}}</p>
+    </div>
+    <div class="card-footer">
+        <a class="btn btn-outline btn-block" href="contacto.html">Consultar<span class="visually-hidden"> sobre {{titulo}}</span></a>
+    </div>
+</article>
