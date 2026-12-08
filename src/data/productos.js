@@ -8,7 +8,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "frenos",
-        imagen: "/src/assets/img/productos/disco-freno.jpg",
+        imagen: "/src/assets/img/productos/disco-freno.svg",
         alt: "Disco de freno perforado con caliper rojo"
     },
     {
@@ -17,7 +17,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "frenos",
-        imagen: "/src/assets/img/productos/pastillas-freno.jpg",
+        imagen: "/src/assets/img/productos/pastillas-freno.svg",
         alt: "Pastillas de freno"
     },
     {
@@ -26,7 +26,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/bujia.jpg",
+        imagen: "/src/assets/img/productos/bujia.svg",
         alt: "Bujía"
     },
     {
@@ -35,7 +35,7 @@ const productos = [
         marca: "Motorcraft (Ford)",
         compatibilidad: "Motores diésel Ford Super Duty",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/aceite-diesel.jpg",
+        imagen: "/src/assets/img/productos/aceite-diesel.svg",
         alt: "Envase de aceite de motor Motorcraft diésel 15W-40"
     },
     {
@@ -44,7 +44,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/filtros.jpg",
+        imagen: "/src/assets/img/productos/filtros.svg",
         alt: "Filtros de aire para motor"
     },
     {
@@ -53,7 +53,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/filtro-aceite.jpg",
+        imagen: "/src/assets/img/productos/filtro-aceite.svg",
         alt: "Filtro de aceite cilíndrico amarillo"
     },
     {
@@ -62,7 +62,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/bomba-agua.jpg",
+        imagen: "/src/assets/img/productos/bomba-agua.svg",
         alt: "Bomba de agua del motor"
     },
     {
@@ -71,7 +71,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/soporte-motor.jpg",
+        imagen: "/src/assets/img/productos/soporte-motor.svg",
         alt: "Soporte de motor de goma y metal"
     },
     {
@@ -80,7 +80,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/tensor-correa.jpg",
+        imagen: "/src/assets/img/productos/tensor-correa.svg",
         alt: "Tensor de correa con resorte y polea"
     },
     {
@@ -89,7 +89,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/polea.jpg",
+        imagen: "/src/assets/img/productos/polea.svg",
         alt: "Polea tensora"
     },
     {
@@ -98,7 +98,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/cuerpo-aceleracion.jpg",
+        imagen: "/src/assets/img/productos/cuerpo-aceleracion.svg",
         alt: "Cuerpo de aceleración con su empaque"
     },
     {
@@ -107,7 +107,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar medida y modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/metales-bancada.jpg",
+        imagen: "/src/assets/img/productos/metales-bancada.svg",
         alt: "Juego de metales de bancada"
     },
     {
@@ -116,7 +116,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar medida y modelo",
         categoria: "suspension",
-        imagen: "/src/assets/img/productos/balinera.jpg",
+        imagen: "/src/assets/img/productos/balinera.svg",
         alt: "Balineras o rodamientos"
     },
     {
@@ -125,7 +125,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "suspension",
-        imagen: "/src/assets/img/productos/amortiguador.jpg",
+        imagen: "/src/assets/img/productos/amortiguador.svg",
         alt: "Amortiguador delantero"
     },
     {
@@ -134,7 +134,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/bobina-encendido.jpg",
+        imagen: "/src/assets/img/productos/bobina-encendido.svg",
         alt: "Bobina de encendido"
     },
     {
@@ -143,7 +143,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/sensor-detonacion.jpg",
+        imagen: "/src/assets/img/productos/sensor-detonacion.svg",
         alt: "Sensor de detonación"
     },
     {
@@ -152,7 +152,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/sensor-flujo-aire.jpg",
+        imagen: "/src/assets/img/productos/sensor-flujo-aire.svg",
         alt: "Sensor de flujo de aire"
     },
     {
@@ -161,7 +161,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/sensor-aceleracion.jpg",
+        imagen: "/src/assets/img/productos/sensor-aceleracion.svg",
         alt: "Sensor de posición de aceleración"
     },
     {
@@ -170,7 +170,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/sensor-oxigeno.jpg",
+        imagen: "/src/assets/img/productos/sensor-oxigeno.svg",
         alt: "Sensor de oxígeno con cable"
     },
     {
@@ -179,7 +179,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/sensor-velocidad.jpg",
+        imagen: "/src/assets/img/productos/sensor-velocidad.svg",
         alt: "Sensor de velocidad"
     },
     {
@@ -188,7 +188,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/sensor-leva.jpg",
+        imagen: "/src/assets/img/productos/sensor-leva.svg",
         alt: "Sensor de posición del árbol de levas"
     },
     {
@@ -197,7 +197,7 @@ const productos = [
         marca: "Motor diésel/gasolina",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/termostato.jpg",
+        imagen: "/src/assets/img/productos/termostato.svg",
         alt: "Carcasa de termostato con sensor y tubos de refrigerante"
     },
     {
@@ -206,7 +206,7 @@ const productos = [
         marca: "Sakura FS-1912",
         compatibilidad: "Intercambiable con 2L2Z-9155-AB",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/filtro-combustible.jpg",
+        imagen: "/src/assets/img/productos/filtro-combustible.svg",
         alt: "Filtro de combustible Sakura FS-1912, intercambiable con 2L2Z-9155-AB"
     },
     {
@@ -215,7 +215,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/deposito-refrigerante.jpg",
+        imagen: "/src/assets/img/productos/deposito-refrigerante.svg",
         alt: "Depósito de expansión de refrigerante con tapa"
     },
     {
@@ -224,7 +224,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/bomba-agua-polea.jpg",
+        imagen: "/src/assets/img/productos/bomba-agua-polea.svg",
         alt: "Bomba de agua con polea negra"
     },
     {
@@ -233,7 +233,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/polea-alternador.jpg",
+        imagen: "/src/assets/img/productos/polea-alternador.svg",
         alt: "Polea de alternador de rueda libre"
     },
     {
@@ -242,7 +242,7 @@ const productos = [
         marca: "Ultra-Power",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/tensor-correa-2.jpg",
+        imagen: "/src/assets/img/productos/tensor-correa-2.svg",
         alt: "Tensor de correa Ultra-Power con polea"
     },
     {
@@ -251,7 +251,7 @@ const productos = [
         marca: "Autolite",
         compatibilidad: "Consultar por tu modelo",
         categoria: "motor",
-        imagen: "/src/assets/img/productos/bujia-autolite.jpg",
+        imagen: "/src/assets/img/productos/bujia-autolite.svg",
         alt: "Bujía Autolite"
     },
     {
@@ -260,7 +260,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/alternador.jpg",
+        imagen: "/src/assets/img/productos/alternador.svg",
         alt: "Alternador con polea de canales"
     },
     {
@@ -269,7 +269,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/alternador-clasico.jpg",
+        imagen: "/src/assets/img/productos/alternador-clasico.svg",
         alt: "Alternador clásico con polea de una canal"
     },
     {
@@ -278,7 +278,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "electrico",
-        imagen: "/src/assets/img/productos/switch-encendido.jpg",
+        imagen: "/src/assets/img/productos/switch-encendido.svg",
         alt: "Switch de encendido"
     },
     {
@@ -287,7 +287,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "suspension",
-        imagen: "/src/assets/img/productos/brazo-control.jpg",
+        imagen: "/src/assets/img/productos/brazo-control.svg",
         alt: "Brazo de control de suspensión"
     },
     {
@@ -296,7 +296,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "suspension",
-        imagen: "/src/assets/img/productos/brazo-trasero.jpg",
+        imagen: "/src/assets/img/productos/brazo-trasero.svg",
         alt: "Brazo de suspensión trasero con bujes"
     },
     {
@@ -305,7 +305,7 @@ const productos = [
         marca: "Marca por definir",
         compatibilidad: "Consultar por tu modelo",
         categoria: "suspension",
-        imagen: "/src/assets/img/productos/cremallera.jpg",
+        imagen: "/src/assets/img/productos/cremallera.svg",
         alt: "Cremallera de dirección hidráulica"
     }
 ];

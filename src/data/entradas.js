@@ -6,7 +6,7 @@ const entradasBlog = [
         titulo: "Revisa el alternador y la batería antes de viajar",
         fecha: "2026-12-01",
         resumen: "Si el carro tarda en arrancar o las luces bajan al ralentí, puede que el alternador no esté cargando bien la batería. Revísalo antes de salir de viaje.",
-        imagen: "/src/assets/img/productos/alternador.jpg",
+        imagen: "/src/assets/img/productos/alternador.svg",
         alt: "Alternador de un vehículo",
         enlace: "catalogo.html#electrico"
     },
@@ -15,7 +15,7 @@ const entradasBlog = [
         titulo: "¿Cuándo cambiar el aceite?",
         fecha: "2026-11-20",
         resumen: "Revisa el manual del vehículo y verifica el nivel con frecuencia. Cambiar el aceite y el filtro a tiempo protege las piezas internas del motor.",
-        imagen: "/src/assets/img/productos/filtro-aceite.jpg",
+        imagen: "/src/assets/img/productos/filtro-aceite.svg",
         alt: "Filtro de aceite",
         enlace: "catalogo.html#motor"
     },
@@ -24,7 +24,7 @@ const entradasBlog = [
         titulo: "Señales de desgaste en los frenos",
         fecha: "2026-11-05",
         resumen: "Ruidos al frenar, vibraciones o un pedal más suave de lo normal indican que las pastillas o los discos necesitan revisión.",
-        imagen: "/src/assets/img/productos/pastillas-freno.jpg",
+        imagen: "/src/assets/img/productos/pastillas-freno.svg",
         alt: "Pastillas de freno",
         enlace: "catalogo.html#frenos"
     },
@@ -33,7 +33,7 @@ const entradasBlog = [
         titulo: "Cómo saber si tus amortiguadores ya cumplieron",
         fecha: "2026-10-18",
         resumen: "Si el carro rebota de más en los baches o se inclina en las curvas, es hora de revisar los amortiguadores para no perder estabilidad.",
-        imagen: "/src/assets/img/productos/amortiguador.jpg",
+        imagen: "/src/assets/img/productos/amortiguador.svg",
         alt: "Amortiguador de suspensión",
         enlace: "catalogo.html#suspension"
     },
@@ -42,7 +42,7 @@ const entradasBlog = [
         titulo: "El filtro de aire también cuenta",
         fecha: "2026-09-30",
         resumen: "Un filtro sucio hace que el motor trabaje más y gaste más combustible. Conviene revisarlo en cada cambio de aceite.",
-        imagen: "/src/assets/img/productos/filtros.jpg",
+        imagen: "/src/assets/img/productos/filtros.svg",
         alt: "Filtros para vehículo",
         enlace: "catalogo.html#motor"
     }
