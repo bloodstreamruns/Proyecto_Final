@@ -1,9 +1,12 @@
 <a class="category-card" href="#{{id}}" data-filtro="{{id}}">
-    <span class="category-card-img" aria-hidden="true">{{{icono}}}</span>
+    <span class="category-card-icono" aria-hidden="true">{{{icono}}}</span>
     <span class="category-card-nombre">{{nombre}}</span>
-    <span class="category-card-texto">{{descripcion}}</span>
-    <span class="category-card-total">
-        <span>{{etiqueta}}</span>
-        <svg class="category-card-flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    <span class="category-card-cuerpo">
+        <span class="category-card-texto">{{descripcion}}</span>
+        <span class="category-card-img">
+            <img src="{{imagen}}" alt="" loading="lazy">
+            <span class="category-card-total">{{etiqueta}}</span>
+        </span>
+        <span class="category-card-cta">Explorar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span>
     </span>
 </a>

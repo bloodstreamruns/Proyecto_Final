@@ -6,6 +6,13 @@ if (catalogo) {
     const lista = catalogo.querySelector('[data-role="catalogo-lista"]');
     const estado = catalogo.querySelector('[data-role="catalogo-estado"]');
 
+    // Si una foto de categoría no existe todavía, se oculta en vez de mostrar el icono roto.
+    catalogo.querySelectorAll('.category-card-img img').forEach((img) => {
+        const ocultar = () => { img.style.display = 'none'; };
+        if (img.complete && img.naturalWidth === 0) ocultar();
+        img.addEventListener('error', ocultar);
+    });
+
     const existe = (id) => id === 'todas' || [...secciones].some((seccion) => seccion.dataset.seccion === id);
 
     const filtrar = (categoria, desplazar) => {
