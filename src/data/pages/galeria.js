@@ -15,8 +15,8 @@ const data = {
             alterno: false,
             imagenes: [
                 { imagen: `${ruta}fachada-local.svg`, alt: "Fachada del local de Atlas Repuestos con su toldo amarillo", titulo: "Fachada del local" },
-                { imagen: `${ruta}estanteria-repuestos.svg`, alt: "Estantes del local con cajas de repuestos ordenadas", titulo: "Estantería de repuestos" },
-                { imagen: `${ruta}mostrador-atencion.svg`, alt: "Mostrador de atención con caja registradora", titulo: "Mostrador de atención" }
+                { imagen: `${ruta}otra-fachada.svg`, alt: "Otra vista del local de Atlas Repuestos", titulo: "Otra vista del local" },
+                { imagen: `${ruta}rotulo-local.svg`, alt: "Rótulo del local de Atlas Repuestos", titulo: "Rótulo del local" }
             ]
         },
         {
@@ -25,7 +25,7 @@ const data = {
             descripcion: "Algunas de las piezas que más se piden.",
             alterno: true,
             imagenes: [
-                { imagen: `${ruta}disco-de-freno.svg`, alt: "Disco de freno ventilado", titulo: "Discos de freno" },
+                { imagen: `${ruta}bomba-agua.svg`, alt: "Bomba de agua del vehículo", titulo: "Bomba de agua" },
                 { imagen: `${ruta}bujias.svg`, alt: "Tres bujías de encendido", titulo: "Bujías" },
                 { imagen: `${ruta}filtro-de-aceite.svg`, alt: "Filtro de aceite cilíndrico", titulo: "Filtros de aceite" }
             ]
